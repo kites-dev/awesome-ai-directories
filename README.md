@@ -31,6 +31,7 @@ A curated list of top AI directories, startup discovery platforms, and submissio
 | **StartupBase** | **70** | StartupBase Team | [startupbase.io](https://startupbase.io/) | [Submit Startup](https://startupbase.io/) |
 | **StartupHub.ai** | **61** | StartupHub Team | [startuphub.ai](https://startuphub.ai/) | [Submit Startup](https://startuphub.ai/) |
 | **There's An AI For That** | **77** | There's An AI For That SRL | [theresanaiforthat.com](https://theresanaiforthat.com/) | [Submit Tool](https://theresanaiforthat.com/submit/) |
+| **Tool Index** | **71** | Kevin Gabeci | [toolindex.net](https://toolindex.net/) | [Submit Tool](https://toolindex.net/submit) |
 | **Toolify.ai** | **72** | Jehanzaib Ahmed / Saifur Rahman | [toolify.ai](https://www.toolify.ai/) | [Submit Tool](https://www.toolify.ai/submit) |
 | **Top AI Tools** | **64** | TopAI Team | [topai.tools](https://topai.tools/) | [Submit Tool](https://topai.tools/submit) |
 | **Uneed** | **75** | Thomas Sanlis | [uneed.best](https://www.uneed.best/) | [Submit Product](https://www.uneed.best/submit) |
