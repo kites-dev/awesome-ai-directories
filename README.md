@@ -10,6 +10,7 @@ A curated list of top AI directories, startup discovery platforms, and submissio
 
 | Directory / Platform | Domain Rating (DR) | Founder / Operator | Website URL | Submission Link |
 | :--- | :---: | :--- | :--- | :--- |
+| **AILaunchRadar** | **15** | AILaunchRadar Team | [ailaunchradar.com](https://ailaunchradar.com/) | [Submit Tool](https://ailaunchradar.com/submit) |
 | **AI Tool Hunt** | **55** | AI Tool Hunt Team | [aitoolhunt.com](https://aitoolhunt.com/) | [Submit Tool](https://aitoolhunt.com/) |
 | **AI Tools fyi** | **43** | AI Tools FYI Team | [aitools.fyi](https://aitools.fyi/) | [Submit Tool](https://aitools.fyi/) |
 | **AI Website Directory** | **13** | **Kites.Dev LLC** | [aiwebsitedirectory.com](https://aiwebsitedirectory.com/) | [Submit Tool](https://aiwebsitedirectory.com/) |
