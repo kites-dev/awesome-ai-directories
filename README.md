@@ -30,6 +30,7 @@ A curated list of top AI directories, startup discovery platforms, and submissio
 | **SaaSHub** | **80** | Stan Bright | [saashub.com](https://www.saashub.com/) | [Submit Software](https://www.saashub.com/submit) |
 | **StartupBase** | **70** | StartupBase Team | [startupbase.io](https://startupbase.io/) | [Submit Startup](https://startupbase.io/) |
 | **StartupHub.ai** | **61** | StartupHub Team | [startuphub.ai](https://startuphub.ai/) | [Submit Startup](https://startuphub.ai/) |
+| **Stepthrough AI Tools Directory** | **-** | Robert Breen | [ynteractive.com](https://ynteractive.com/content/ai-tools) | [Submit Tool](https://ynteractive.com/content/ai-tools/submit) |
 | **There's An AI For That** | **77** | There's An AI For That SRL | [theresanaiforthat.com](https://theresanaiforthat.com/) | [Submit Tool](https://theresanaiforthat.com/submit/) |
 | **Toolify.ai** | **72** | Jehanzaib Ahmed / Saifur Rahman | [toolify.ai](https://www.toolify.ai/) | [Submit Tool](https://www.toolify.ai/submit) |
 | **Top AI Tools** | **64** | TopAI Team | [topai.tools](https://topai.tools/) | [Submit Tool](https://topai.tools/submit) |
